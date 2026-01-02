@@ -1,0 +1,15 @@
+# https://book.getfoundry.sh/reference/config/overview
+
+[profile.default]
+
+libs = ["lib"]
+
+optimizer = true
+optimizer_runs = 1
+
+remappings = [
+	"@oz/=lib/openzeppelin-contracts/contracts/",
+]
+
+# forge i foundry-rs/forge-std
+# forge i OpenZeppelin/openzeppelin-contracts@release-v5.3

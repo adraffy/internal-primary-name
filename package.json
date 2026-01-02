@@ -1,0 +1,12 @@
+{
+	"name": "internal-primary-name",
+	"type": "module",
+	"private": true,
+	"devDependencies": {
+		"@adraffy/blocksmith": "^0.1.59",
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	}
+}
